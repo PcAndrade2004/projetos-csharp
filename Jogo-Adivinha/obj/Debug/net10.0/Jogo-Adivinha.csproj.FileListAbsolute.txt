@@ -1,0 +1,14 @@
+C:\dev\projetos\csharp\Jogo-Adivinha\bin\Debug\net10.0\Jogo-Adivinha.exe
+C:\dev\projetos\csharp\Jogo-Adivinha\bin\Debug\net10.0\Jogo-Adivinha.deps.json
+C:\dev\projetos\csharp\Jogo-Adivinha\bin\Debug\net10.0\Jogo-Adivinha.runtimeconfig.json
+C:\dev\projetos\csharp\Jogo-Adivinha\bin\Debug\net10.0\Jogo-Adivinha.dll
+C:\dev\projetos\csharp\Jogo-Adivinha\bin\Debug\net10.0\Jogo-Adivinha.pdb
+C:\dev\projetos\csharp\Jogo-Adivinha\obj\Debug\net10.0\Jogo-Adivinha.GeneratedMSBuildEditorConfig.editorconfig
+C:\dev\projetos\csharp\Jogo-Adivinha\obj\Debug\net10.0\Jogo-Adivinha.AssemblyInfoInputs.cache
+C:\dev\projetos\csharp\Jogo-Adivinha\obj\Debug\net10.0\Jogo-Adivinha.AssemblyInfo.cs
+C:\dev\projetos\csharp\Jogo-Adivinha\obj\Debug\net10.0\Jogo-Adivinha.csproj.CoreCompileInputs.cache
+C:\dev\projetos\csharp\Jogo-Adivinha\obj\Debug\net10.0\Jogo-Adivinha.dll
+C:\dev\projetos\csharp\Jogo-Adivinha\obj\Debug\net10.0\refint\Jogo-Adivinha.dll
+C:\dev\projetos\csharp\Jogo-Adivinha\obj\Debug\net10.0\Jogo-Adivinha.pdb
+C:\dev\projetos\csharp\Jogo-Adivinha\obj\Debug\net10.0\Jogo-Adivinha.genruntimeconfig.cache
+C:\dev\projetos\csharp\Jogo-Adivinha\obj\Debug\net10.0\ref\Jogo-Adivinha.dll
